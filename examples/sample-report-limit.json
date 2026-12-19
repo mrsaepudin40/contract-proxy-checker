@@ -1,0 +1,24 @@
+{
+  "admin_type": "multisig",
+  "chain": "Example Chain",
+  "components": {
+    "admin_control": 16.0,
+    "audit_and_powers": 8.0,
+    "reaction_window": 0.0,
+    "upgrade_stability": 4.0,
+    "verification": 20.0
+  },
+  "contract_name": "Example Young Staking",
+  "hard_blockers": [],
+  "is_proxy": true,
+  "proxy_type": "uups",
+  "reaction_window_hours": 0.0,
+  "score": 48.0,
+  "suggested_max_deposit_usd": 200.0,
+  "value_at_risk_usd": 800.0,
+  "verdict": "TRUST WITH LIMIT",
+  "warnings": [
+    "owner can pause: exits may be frozen during an incident",
+    "reaction window under 24h: a surprise upgrade can land before you can exit"
+  ]
+}

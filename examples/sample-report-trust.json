@@ -1,0 +1,23 @@
+{
+  "admin_type": "multisig",
+  "chain": "Example Chain",
+  "components": {
+    "admin_control": 28.0,
+    "audit_and_powers": 13.0,
+    "reaction_window": 20.0,
+    "upgrade_stability": 15.0,
+    "verification": 20.0
+  },
+  "contract_name": "Example Timelocked Vault",
+  "hard_blockers": [],
+  "is_proxy": true,
+  "proxy_type": "transparent",
+  "reaction_window_hours": 72.0,
+  "score": 96.0,
+  "suggested_max_deposit_usd": 2000.0,
+  "value_at_risk_usd": 2000.0,
+  "verdict": "TRUST",
+  "warnings": [
+    "owner can pause: exits may be frozen during an incident"
+  ]
+}

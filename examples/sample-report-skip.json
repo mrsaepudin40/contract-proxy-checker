@@ -1,0 +1,29 @@
+{
+  "admin_type": "eoa",
+  "chain": "Example Chain",
+  "components": {
+    "admin_control": 4.0,
+    "audit_and_powers": 0.0,
+    "reaction_window": 0.0,
+    "upgrade_stability": 0.0,
+    "verification": 0.0
+  },
+  "contract_name": "Example Anonymous Farm",
+  "hard_blockers": [
+    "single EOA admin can mint/drain: one key compromise empties the contract",
+    "implementation source unverified: live logic cannot be read",
+    "upgraded <24h ago with no public announcement"
+  ],
+  "is_proxy": true,
+  "proxy_type": "uups",
+  "reaction_window_hours": 0.0,
+  "score": 4.0,
+  "suggested_max_deposit_usd": 0.0,
+  "value_at_risk_usd": 5000.0,
+  "verdict": "DO NOT DEPOSIT",
+  "warnings": [
+    "owner can pause: exits may be frozen during an incident",
+    "reaction window under 24h: a surprise upgrade can land before you can exit",
+    "value at risk >= $1,000 with score under 75: size down or wait for stronger controls"
+  ]
+}
